@@ -14,50 +14,69 @@
   <meta property="og:url" content="https://baqlagames.com/fuel-panic/">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/webp" href="cover.webp">
-  <link rel="stylesheet" href="../site.css?v=20261229">
+  <link rel="stylesheet" href="../site.css?v=20261229b">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"VideoGame","name":"Fuel Panic","url":"https://baqlagames.com/fuel-panic/","image":"https://baqlagames.com/fuel-panic/cover.webp","description":"Slip between cars, grab fuel and outrun the patrol. A full tank buys you time. A gap in traffic buys you a way out.","publisher":{"@type":"Organization","name":"Baqla Games","url":"https://baqlagames.com/"}}
   </script>
+  <script defer src="../game.js?v=20261229b"></script>
 </head>
-<body class="motor">
+<body class="motor" id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
-    <div class="wrap game-bar">
-      <a class="game-link" href="../#more-games"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>More games</a>
-      <a class="logo" href="../" aria-label="Baqla Games home"><img src="../images/lounge/logo.webp" width="420" height="191" alt="Baqla"></a>
+    <div class="wrap studio-bar">
+      <a class="wordmark" href="../" aria-label="Baqla Games home"><img src="../images/lounge/logo.webp" width="420" height="191" alt="Baqla"><span>Games</span></a>
+      <nav class="game-picker" aria-label="Games">
+        <a href="../">
+          <img src="../images/current/icon-192.png" width="46" height="46" alt="">
+          <span>Baqla<small>Card games</small></span>
+        </a>
+        <a href="../baseball-land/">
+          <img src="../baseball-land/cover.webp" width="46" height="46" alt="">
+          <span>Baseball Land<small>2.0 very soon</small></span>
+        </a>
+        <a href="#top" aria-current="page">
+          <img src="../fuel-panic/cover.webp" width="46" height="46" alt="">
+          <span>Fuel Panic<small>Coming soon</small></span>
+        </a>
+      </nav>
+      <div class="quick-links">
+        <a class="help-link" href="#support">Get updates<svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+
+      </div>
     </div>
   </header>
   <main id="main">
     <section class="game-hero" aria-labelledby="title">
+      <div class="key-art"><img class="cover" src="cover.webp" width="1024" height="1024" alt="A white car with red racing stripes pulls alongside a fuel can." fetchpriority="high"></div>
       <div class="wrap">
         <div>
-          <p class="studio-status">Coming soon</p>
+          <p class="studio-status"><span aria-hidden="true"></span>Coming soon</p>
           <h1 id="title">Fuel <br><em>Panic</em></h1>
-          <p>Slip between cars, grab fuel and outrun the patrol. A full tank buys you time. A gap in traffic buys you a way out.</p>
+          <p>Dodge traffic, grab fuel and outrun the patrol. How far can you drive on your last tank?</p>
           <div class="actions">
-            <a class="gold-button" href="#preview">See gameplay ↓</a>
-            <a class="game-link" href="#support">Get updates</a>
+            <a class="gold-button" href="#preview">See gameplay <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+            <a class="game-link" href="https://www.instagram.com/baqlagames/?hl=en">Follow on Instagram <svg class="icon link" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
           </div>
         </div>
-        <img class="cover" src="cover.webp" width="1024" height="1024" alt="A white car with red racing stripes pulls alongside a fuel can." fetchpriority="high">
       </div>
     </section>
-    <section class="game-shots felt" id="preview" aria-labelledby="preview-title">
+    <section class="game-shots" id="preview" aria-labelledby="preview-title">
       <div class="wrap">
         <h2 id="preview-title" class="ornate">On the road</h2>
-        <div class="game-scenes">
+        <div class="scene-picker" role="group" aria-label="Choose a scene" hidden></div>
+        <div class="game-scenes" id="gallery" aria-label="Gameplay screenshots" role="group">
           <a href="coast.webp">
-            <img src="coast.webp" width="780" height="1601" alt="A coastal highway lined with palms" loading="lazy">
+            <div class="snap"><img src="coast.webp" width="780" height="1601" alt="A coastal highway lined with palms" loading="lazy"><span><svg class="icon view" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span></div>
             <h3>Coast</h3>
             <p>Find a gap between the cars and follow the coins.</p>
           </a>
           <a href="neon.webp">
-            <img src="neon.webp" width="780" height="1601" alt="A night drive on a neon city street" loading="lazy">
+            <div class="snap"><img src="neon.webp" width="780" height="1601" alt="A night drive on a neon city street" loading="lazy"><span><svg class="icon view" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span></div>
             <h3>City lights</h3>
             <p>Read the traffic under the glow of neon signs.</p>
           </a>
           <a href="ice.webp">
-            <img src="ice.webp" width="780" height="1601" alt="Cars racing between ice-covered buildings" loading="lazy">
+            <div class="snap"><img src="ice.webp" width="780" height="1601" alt="Cars racing between ice-covered buildings" loading="lazy"><span><svg class="icon view" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span></div>
             <h3>Ice</h3>
             <p>Watch for an opening on the snowbound highway.</p>
           </a>
@@ -70,17 +89,29 @@
           <h2 id="contact-title">Fuel Panic updates</h2>
           <p>Follow Baqla Games for a release date and more gameplay.</p>
         </div>
-        <a href="https://www.instagram.com/baqlagames/">Baqla Games on Instagram ↗</a>
+        <a href="https://www.instagram.com/baqlagames/">Baqla Games on Instagram <svg class="icon link" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
       </div>
     </section>
   </main>
   <footer>
     <div class="wrap">
-      <a href="../">Baqla Games</a>
+      <a href="../">Baqla card games</a>
       <a href="../baseball-land/">Baseball Land</a>
       <a href="mailto:baqlagame@gmail.com">Contact us</a>
       <span>© 2026 Baqla Games</span>
     </div>
   </footer>
+  <dialog id="screens" aria-labelledby="screens-title">
+    <div class="dialog-top">
+      <h2 id="screens-title">Gameplay</h2>
+      <button class="circle" type="button" data-close aria-label="Close" autofocus><svg class="icon close" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+    </div>
+    <div class="still"><img alt=""></div>
+    <div class="controls">
+      <button type="button" class="circle" data-step="-1" aria-label="Previous screenshot"><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+      <span class="position" aria-live="polite"></span>
+      <button type="button" class="circle" data-step="1" aria-label="Next screenshot"><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+    </div>
+  </dialog>
 </body>
 </html>

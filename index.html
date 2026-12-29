@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#052b26">
   <title>Baqla Games | Baqla, Baseball Land &amp; Fuel Panic</title>
   <meta name="description" content="Play Texas Hold’em, Color Clash, Rummy and Dutch in Baqla. Discover Baseball Land for iPhone and iPad and preview Baseball Land 2.0 and Fuel Panic.">
-  <meta property="og:title" content="Baqla | Game night, anywhere.">
-  <meta property="og:description" content="Four card games for iPhone and iPad. Share a room code and bring your friends to the table.">
+  <meta property="og:title" content="Baqla Games | Baqla, Baseball Land &amp; Fuel Panic">
+  <meta property="og:description" content="Gather friends for a card game, take on the bosses in Baseball Land or get a first look at Fuel Panic.">
   <meta property="og:image" content="https://baqlagames.com/images/lounge/table.webp">
   <meta property="og:image:alt" content="Baqla’s green mascot holding three cards in a seaside train carriage">
   <meta property="og:type" content="website">
@@ -17,7 +17,7 @@
   <link rel="icon" type="image/png" href="images/current/icon-192.png">
   <link rel="apple-touch-icon" href="images/current/icon-512.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="stylesheet" href="site.css?v=20261229">
+  <link rel="stylesheet" href="site.css?v=20261229b">
   <script defer src="site.js?v=20261212"></script>
   <script type="application/ld+json">
   {
@@ -50,20 +50,34 @@
     </symbol>
   </svg>
   <header class="masthead">
-    <div class="wrap bar">
-      <a class="logo" href="#top" aria-label="Baqla home"><img src="images/lounge/logo.webp" width="420" height="191" alt="Baqla"></a>
-      <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
-      <nav id="nav" aria-label="Main">
-        <a href="#top" aria-current="location">Home</a>
-        <a href="#games">Card games</a>
-        <a href="#world">Collection</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#more-games">More games</a>
-        <a href="#faq">FAQ</a>
+    <div class="wrap studio-bar">
+      <a class="wordmark" href="#top" aria-label="Baqla Games home"><img src="images/lounge/logo.webp" width="420" height="191" alt="Baqla"><span>Games</span></a>
+      <nav class="game-picker" aria-label="Games">
+        <a href="#top" aria-current="page">
+          <img src="images/current/icon-192.png" width="46" height="46" alt="">
+          <span>Baqla<small>Card games</small></span>
+        </a>
+        <a href="baseball-land/">
+          <img src="baseball-land/cover.webp" width="46" height="46" alt="">
+          <span>Baseball Land<small>2.0 very soon</small></span>
+        </a>
+        <a href="fuel-panic/">
+          <img src="fuel-panic/cover.webp" width="46" height="46" alt="">
+          <span>Fuel Panic<small>Coming soon</small></span>
+        </a>
       </nav>
-      <a class="gold-button" href="https://apps.apple.com/app/id6448760057">
-        <svg class="icon" aria-hidden="true"><use href="#download"/></svg>Get Baqla
-      </a>
+      <div class="quick-links">
+        <a class="gold-button" href="https://apps.apple.com/app/id6448760057"><svg class="icon download" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Get Baqla</a>
+        <button class="menu" type="button" aria-label="Explore Baqla" aria-expanded="false" aria-controls="nav"><span></span></button>
+        <nav id="nav" aria-label="Explore Baqla">
+          <a href="#top" aria-current="location">Home</a>
+          <a href="#games">Card games</a>
+          <a href="#world">Collection</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#more-games">More games</a>
+          <a href="#faq">FAQ &amp; support</a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -77,18 +91,13 @@
         <div class="hero-copy">
           <div class="flourish" aria-hidden="true"><svg><use href="#suits"/></svg></div>
           <h1 id="intro">Game night,<br><em>anywhere.</em></h1>
-          <p>Four card games for iPhone and iPad. Play solo, join a quick match or invite friends to your table.</p>
+          <p>Play four card games in Baqla on iPhone and iPad. Go solo, join a quick match or invite friends to your table.</p>
           <div class="actions">
             <a class="badge" href="https://apps.apple.com/app/id6448760057"><img src="images/lounge/app-store.svg" width="165" height="55" alt="Download on the App Store"></a>
             <button class="watch" id="trailer" type="button" data-trailer aria-haspopup="dialog">
               <span><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>Watch trailer
             </button>
           </div>
-          <a class="other-titles" href="#more-games">
-            <img src="baseball-land/cover.webp" width="32" height="32" alt="">
-            <img src="fuel-panic/cover.webp" width="32" height="32" alt="">
-            Baseball Land &amp; Fuel Panic <svg class="icon" aria-hidden="true"><use href="#next"/></svg>
-          </a>
         </div>
       </div>
     </section>
@@ -96,7 +105,7 @@
     <section class="games felt" id="games" aria-labelledby="games-title">
       <span id="modes"></span>
       <div class="wrap">
-        <h2 id="games-title" class="ornate">Pick your game</h2>
+        <h2 id="games-title" class="ornate">Baqla card games</h2>
         <div class="deck">
           <a class="card" href="images/refresh-20261105/texas-holdem-default-1920x886.webp" data-preview="poker" aria-label="How to play Texas Hold’em" aria-haspopup="dialog">
             <img src="images/lounge/poker.webp" alt="" width="540" height="640" loading="lazy">
@@ -228,15 +237,15 @@
 
     <section class="studio" id="more-games" aria-labelledby="studio-title">
       <div class="wrap">
-        <h2 class="ornate" id="studio-title">More from Baqla Games</h2>
+        <h2 class="ornate" id="studio-title">More from the studio</h2>
         <div class="studio-shelf">
           <a class="studio-game" href="baseball-land/" id="baseball-land">
             <img src="baseball-land/cover.webp" width="1024" height="1024" loading="lazy" alt="">
             <div>
               <p class="studio-status">2.0 coming very soon</p>
               <h3>Baseball Land</h3>
-              <p>Send pitches back at the bosses and keep your combo alive.</p>
-              <span>Get the game <svg class="icon" aria-hidden="true"><use href="#next"/></svg></span>
+              <p>Battle bosses and chase a new high score.</p>
+              <span>Explore 2.0 <svg class="icon" aria-hidden="true"><use href="#next"/></svg></span>
             </div>
           </a>
           <a class="studio-game" href="fuel-panic/" id="fuel-panic">
@@ -244,8 +253,8 @@
             <div>
               <p class="studio-status">Coming soon</p>
               <h3>Fuel Panic</h3>
-              <p>Weave through traffic and outrun the patrol before the tank runs dry.</p>
-              <span>Preview the race <svg class="icon" aria-hidden="true"><use href="#next"/></svg></span>
+              <p>Dodge traffic and refuel before your tank runs dry.</p>
+              <span>See gameplay <svg class="icon" aria-hidden="true"><use href="#next"/></svg></span>
             </div>
           </a>
         </div>
@@ -311,7 +320,7 @@
       <a href="https://www.instagram.com/baqlagames/?hl=en">Instagram</a>
       <a href="https://www.tiktok.com/@baqlagames">TikTok</a>
       <a href="privacy/">Privacy policy</a>
-      <span>© <span id="year">2026</span> BaqlaGames</span>
+      <span>© <span id="year">2026</span> Baqla Games</span>
     </div>
   </footer>
 
