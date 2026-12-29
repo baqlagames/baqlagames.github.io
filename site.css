@@ -220,7 +220,7 @@ footer span {color:var(--muted)}
   .bar {display:flex;gap:14px}
   .logo {width:110px;margin-right:auto}
   .gold-button {font-size:15px;padding:8px 16px;min-height:44px;gap:7px}
-  .menu {order:3;width:44px;height:44px;display:grid;place-items:center;margin-right:-8px}
+  .menu {order:3;width:44px;height:44px;display:grid;place-items:center}
   .menu span,.menu span::after,.menu span::before {position:relative;display:block;width:24px;height:2px;background:currentColor;border-radius:2px}
   .menu span::before,.menu span::after {content:"";position:absolute;top:-7px}
   .menu span::after {top:7px}
@@ -324,6 +324,93 @@ footer span {color:var(--muted)}
   dialog .caption {padding:6px 12px;flex-direction:row;text-align:left}
   dialog .caption p {font-size:14px;line-height:1.25}
   #movie video {max-height:calc(98dvh - 55px)}
+}
+/* More games from the studio */
+.other-titles {display:inline-flex;align-items:center;min-height:46px;gap:9px;margin-top:20px;font-size:15px;font-weight:700;color:var(--ivory)}
+.other-titles:hover {color:var(--gold)}
+.other-titles img {width:32px;aspect-ratio:1;border:1px solid var(--gold);border-radius:50%}
+.other-titles img+img {margin-left:-16px}
+.other-titles .icon {width:17px;color:var(--gold)}
+.studio {padding:var(--space) 0;background:linear-gradient(145deg,#031f1d,#062f29);border-top:1px solid var(--rule)}
+.studio h2,.game-shots h2 {font-size:clamp(35px,3.6vw,60px);margin-bottom:clamp(30px,3vw,52px)}
+.studio-shelf {display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2vw,38px)}
+.studio-game {display:grid;grid-template-columns:41% 1fr;gap:5%;align-items:center;background:#093a32;border:1px solid var(--rule);border-radius:22px;padding:clamp(15px,1.6vw,26px);transition:border-color .2s,transform .2s}
+.studio-game img {width:100%;border-radius:14px;box-shadow:0 6px 16px #04141155}
+.studio-game h3 {font-size:clamp(27px,2.35vw,39px);margin:8px 0 10px}
+.studio-game p:not(.studio-status) {font-size:clamp(15px,1.08vw,17px);color:var(--muted)}
+.studio-status {font-size:clamp(11px,.88vw,14px);letter-spacing:.12em;text-transform:uppercase;font-weight:850;color:var(--gold)}
+.studio-game span,.game-link {display:inline-flex;align-items:center;gap:8px;font-weight:750;color:var(--gold);font-size:16px}
+.studio-game span {margin-top:18px}
+.studio-game .icon {width:19px}
+.studio-game:hover {transform:translateY(-3px);border-color:var(--gold)}
+.studio-game:active {transform:none}
+.game-link {min-height:44px}
+.game-link:hover {color:var(--ivory)}
+.game-bar {display:flex;align-items:center;justify-content:space-between;gap:10px;height:var(--bar)}
+.game-bar .icon {transform:rotate(180deg)}
+.game-bar .logo {margin:0}
+.game-hero {background:radial-gradient(ellipse at 75% 50%,#0e6453,transparent 57%),linear-gradient(110deg,#021f1d,#063b32)}
+.motor .game-hero {background:radial-gradient(ellipse at 75% 50%,#354572,transparent 57%),linear-gradient(110deg,#071e28,#19273f)}
+.game-hero .wrap {max-width:1150px;display:grid;grid-template-columns:1.14fr 1fr;gap:7%;align-items:center;padding-block:clamp(48px,5.5vw,96px)}
+.game-hero .cover {width:100%;border-radius:11%;box-shadow:0 22px 50px #04171473,0 0 0 1px #ffe8af66}
+.game-hero .studio-status {font-size:clamp(13px,1.15vw,16px)}
+.game-hero h1 {margin:18px 0 24px;font-size:clamp(70px,7.8vw,121px);line-height:.95;text-shadow:0 5px 24px #00171450}
+.game-hero p:not(.studio-status) {font-size:clamp(18px,1.5vw,23px);max-width:35ch;color:var(--ivory)}
+.game-hero .actions {flex-wrap:wrap;gap:16px 30px;margin-top:30px}
+.game-hero small {display:block;color:var(--muted);font-size:14px;margin-top:16px}
+.game-shots {padding-block:var(--space);border-top:1px solid var(--rule)}
+.game-shots .wrap {max-width:1080px}
+.game-scenes {display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3.1vw,62px)}
+.game-scenes a {text-align:center}
+.game-scenes img {width:100%;border-radius:17px;box-shadow:0 12px 32px #04171466,0 0 0 1px var(--rule)}
+.game-scenes a:hover img {outline:2px solid var(--gold)}
+.game-scenes h3 {margin:25px 0 10px;font-size:clamp(22px,2vw,32px)}
+.game-scenes p {color:var(--muted);font-size:clamp(15px,1.1vw,18px)}
+.game-contact {background:var(--paper);color:var(--deep);padding-block:clamp(38px,4vw,66px)}
+.game-contact .wrap {max-width:1080px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.game-contact h2 {font-size:clamp(30px,3.2vw,48px);margin-bottom:9px}
+.game-contact a {display:inline-flex;min-height:46px;align-items:center;color:#04584a;font-weight:750;text-decoration:underline;text-underline-offset:5px}
+@media(min-width:801px) and (max-width:1130px) {
+  .masthead .bar {width:94%;gap:14px}
+  .masthead nav {gap:clamp(13px,1.8vw,21px);font-size:15px}
+  .masthead .gold-button {padding-inline:14px}
+}
+@media (max-width:1100px) {
+  .studio-game {grid-template-columns:36% 1fr;gap:5%}
+  .studio-game .studio-status {letter-spacing:.07em}
+}
+@media (max-width:860px) {
+  .studio-game {display:flex;flex-direction:column;gap:20px;align-items:flex-start;padding:20px}
+  .studio-game div {display:flex;flex:1;flex-direction:column}
+  .studio-game span {margin-top:auto;padding-top:16px}
+  .game-hero .wrap {gap:5%;grid-template-columns:1.2fr 1fr}
+  .game-hero h1 {font-size:8.8vw}
+}
+@media (max-width:700px) {
+  .game-hero .wrap {display:flex;flex-direction:column-reverse;gap:30px;text-align:center;padding-block:32px 42px}
+  .game-hero .cover {width:min(65vw,300px)}
+  .game-hero h1 {font-size:clamp(45px,11.6vw,73px);margin:12px auto 18px}
+  .game-hero h1 br {display:none}
+  .game-hero .actions {justify-content:center;margin-top:22px;gap:12px 20px}
+  .game-hero .actions .game-link {font-size:15px}
+  .game-hero p:not(.studio-status) {margin:auto}
+  .game-scenes {grid-template-columns:1fr;gap:45px}
+  .game-scenes a {max-width:330px;width:88%;margin:auto}
+  .game-scenes h3 {font-size:28px}
+  .game-scenes p {font-size:17px}
+  .game-contact .wrap {display:block}
+  .game-contact a {margin-top:8px}
+}
+@media (max-width:600px) {
+  .other-titles {margin-top:15px;font-size:14px}
+  .hero .wrap {padding-bottom:24px}
+  .studio-shelf {grid-template-columns:1fr}
+  .studio-game {display:grid;grid-template-columns:34% 1fr;align-items:center;padding:16px;gap:16px}
+  .studio-game h3 {font-size:26px;margin-block:6px}
+  .studio-game span {font-size:15px;padding-top:10px}
+  .studio-game .studio-status {font-size:10.5px}
+  .studio .ornate,.game-shots .ornate {font-size:32px;gap:10px}
+  .game-shots .ornate::after,.game-shots .ornate::before,.studio .ornate::after,.studio .ornate::before {width:32px;flex:none}
 }
 @media(prefers-reduced-motion:reduce) {
   html {scroll-behavior:auto}
